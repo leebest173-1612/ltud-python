@@ -1,0 +1,10 @@
+diem = float(input("Nhập điểm tổng kết (0 đến 10): "))
+vang = int(input("Nhập số buổi vắng: "))
+if diem < 0 or diem > 10 or vang < 0:
+        print("Dữ liệu không hợp lệ")
+elif diem >= 9 and vang == 0:
+        print("Học bổng A")
+elif diem >= 8 and vang <= 1:
+        print("Học bổng B")
+else:
+        print("Chưa đạt")
