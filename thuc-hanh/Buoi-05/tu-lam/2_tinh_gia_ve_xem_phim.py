@@ -20,5 +20,5 @@ def tinh_gia_ve_moi(tuoi,gia_goc_khac):
     else:
         return gia_goc_khac
     
-print(tinh_gia_ve(tuoi=tuoi,GIA_GOC=GIA_GOC))
-print(tinh_gia_ve(tuoi=tuoi,gia_goc_khac=gia_goc_khac))
+print(round(tinh_gia_ve(tuoi=tuoi,GIA_GOC=GIA_GOC)))
+print(round(tinh_gia_ve_moi(tuoi=tuoi,gia_goc_khac=gia_goc_khac)))
