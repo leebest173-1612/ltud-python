@@ -1,18 +1,20 @@
-n =int(input("nhap n: "))
-
 def thong_ke_chu_so(n):
-    chu_so_chan=0
-    tong=0
-    while(n>0):
-        sodu=n%10
-        chu_so_chan+=1
-        tong+=sodu
-        n/=10
+    if n == 0:
+        return 1, 0
+
+    chu_so_chan = 0
+    tong = 0
+    while n > 0:
+        digit = n % 10
+        if digit % 2 == 0:
+            chu_so_chan += 1
+        tong += digit
+        n //= 10
+
+    return chu_so_chan, tong
 
 
-    return chu_so_chan,tong
-
-
-so,tong=thong_ke_chu_so(n)
-print(so)
+n = int(input("nhap n: "))
+chan, tong = thong_ke_chu_so(n)
+print(chan)
 print(tong)
